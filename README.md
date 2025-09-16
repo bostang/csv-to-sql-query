@@ -1,5 +1,30 @@
 # Konverter CSV ke SQL 🚀
 
+## Contoh Penggunaan
+
+![1758003936953](image/README/1758003936953.png)
+
+- file input
+
+```csv
+id,nama,umur,jenis_kelamin
+1,Bostang,22,Pria
+2,Erika,54,Wanita
+3,Troy,27,Pria
+4,Ryu,1,Pria
+```
+
+- file output
+
+```sql
+-- INSERT INTO users
+INSERT INTO [dbo].[users] ([id], [nama], [umur], [jenis_kelamin]) VALUES
+('1', 'Bostang', '22', 'Pria'),
+('2', 'Erika', '54', 'Wanita'),
+('3', 'Troy', '27', 'Pria'),
+('4', 'Ryu', '1', 'Pria');
+```
+
 ## Deskripsi Proyek
 
 Proyek ini adalah sebuah alat bantu berbasis Python yang dapat mengonversi data dari file CSV menjadi skrip `INSERT INTO` SQL. Dirancang dengan antarmuka pengguna grafis (GUI) yang sederhana, alat ini memungkinkan pengguna non-teknis untuk dengan mudah memindahkan data dari format spreadsheet ke database SQL tanpa perlu menulis kode secara manual.
