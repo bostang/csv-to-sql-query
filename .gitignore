@@ -1,0 +1,5 @@
+venv/*
+data/*
+output/*
+build/*
+main_gui.spec
